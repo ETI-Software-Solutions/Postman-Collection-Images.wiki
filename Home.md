@@ -13,3 +13,4 @@ https://raw.githubusercontent.com/ETI-Software-Solutions/Postman-Collection-Imag
 
 [[https://github.com/ETI-Software-Solutions/Postman-Collection-Images/COPS-Profile.png|alt=copsProfile]]
 
+[[https://github.com/ETI-Software-Solutions/Popstman-Collection-Images/blob/main/img/COPS-Profile.png|alt=copsProfile]]
