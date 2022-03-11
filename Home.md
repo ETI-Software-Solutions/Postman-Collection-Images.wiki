@@ -10,3 +10,6 @@ https://raw.githubusercontent.com/ETI-Software-Solutions/Postman-Collection-Imag
 ![Alt text here](/COPS-Profile.png)
 
 [[https://github.com/USERNAME/ETI-Software-Solutions/blob/main/img/COPS-Profile.png|alt=copsProfile]]
+
+[[https://github.com/tiddbits/ETI-Software-Solutions/blob/main/img/COPS-Profile.png|alt=copsProfile]]
+
